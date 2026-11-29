@@ -1,0 +1,98 @@
+{
+	"credit": "Made with Blockbench",
+	"texture": "creeper.png",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"boxes": [
+				{"coordinates": [-4, 21, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": 0.5}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"submodels": [
+				{
+					"id": "body2",
+					"invertAxis": "xy",
+					"translate": [0, 21, 0],
+					"boxes": [
+						{"coordinates": [-4, -12, -2, 8, 12, 4], "textureOffset": [16, 16]}
+					]
+				},
+				{
+					"id": "left_arm",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [-5, 19, 0],
+					"boxes": [
+						{"coordinates": [-3, -10, -2, 4, 12, 4], "textureOffset": [40, 16]}
+					]
+				},
+				{
+					"id": "right_arm",
+					"invertAxis": "xy",
+					"translate": [5, 19, 0],
+					"boxes": [
+						{"coordinates": [-1, -10, -2, 4, 12, 4], "textureOffset": [40, 16]}
+					]
+				},
+				{
+					"id": "left_leg",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [-1.9, 7, 0],
+					"boxes": [
+						{"coordinates": [-2.1, -7, -2, 4, 9, 4], "textureOffset": [0, 16]}
+					]
+				},
+				{
+					"id": "right_leg",
+					"invertAxis": "xy",
+					"translate": [1.9, 7, 0],
+					"boxes": [
+						{"coordinates": [-1.9, -7, -2, 4, 9, 4], "textureOffset": [0, 16]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"left_arm.rx": "sin(limb_swing*1)*limb_speed*1",
+					"right_arm.rx": "sin(limb_swing*-1)*limb_speed*1",
+					"right_leg.rx": "sin(limb_swing*1)*limb_speed*1",
+					"left_leg.rx": "sin(limb_swing*-1)*limb_speed*1"
+				}
+			]
+		},
+		{
+			"part": "leg1",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2, -6, -4]
+		},
+		{
+			"part": "leg2",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"translate": [2, -6, -4]
+		},
+		{
+			"part": "leg3",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2, -6, 4]
+		},
+		{
+			"part": "leg4",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"translate": [2, -6, 4]
+		}
+	]
+}
